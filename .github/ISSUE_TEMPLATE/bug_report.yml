@@ -1,0 +1,23 @@
+name: Bug Report
+description: Report a numerical, convergence, stability, or API bug in ODEProbe.jl.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What went wrong and what numerical behavior did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reprex
+    attributes:
+      label: Minimal Reproducible Example (Julia)
+      render: julia
+    validations:
+      required: true
+  - type: input
+    id: julia_version
+    attributes:
+      label: Julia Version & OS
+      placeholder: "e.g., Julia 1.11.2 on Ubuntu 24.04"

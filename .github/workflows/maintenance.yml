@@ -1,0 +1,23 @@
+name: Maintenance Check
+
+on:
+  schedule:
+    - cron: "41 5 * * 3"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify package metadata files exist
+        run: |
+          test -f Project.toml
+          test -f src/ODEProbe.jl
+          test -f test/runtests.jl
+          test -f LICENSE
+          echo "Metadata audit completed cleanly (read-only; no automated commits)."

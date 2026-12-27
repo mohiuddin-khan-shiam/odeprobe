@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest a new ODE solver, test problem, or diagnostic.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposed Addition
+      description: Describe the method, order/stability properties, and reference citation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Design Fit
+      options:
+        - label: Uses only Julia standard libraries (`LinearAlgebra`, `Printf`, `Test`).

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "ODEProbe.jl: Pure-Julia ODE Solver Benchmark and Stiffness Diagnostic Toolkit"
+message: "If you use ODEProbe.jl in teaching, research, or numerical benchmarks, please cite it using this metadata."
+type: software
+authors:
+  - family-names: "Shiam"
+    given-names: "S. M. Mohiuddin Khan"
+version: "0.1.0"
+date-released: "2026-12-27"
+license: "MIT"
+keywords:
+  - julia
+  - ode
+  - numerical-analysis
+  - runge-kutta
+  - dormand-prince
+  - stiffness
+  - benchmarking
